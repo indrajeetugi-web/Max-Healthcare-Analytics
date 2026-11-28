@@ -7,21 +7,14 @@ An interactive hospital analytics project built on a **synthetic dataset modelle
 ## 📑 Table of contents
 
 1. [Project overview](#-project-overview)
-2. [Dashboard preview](#-dashboard-preview)
 3. [Key features](#-key-features)
 4. [Dashboard pages in detail](#-dashboard-pages-in-detail)
-5. [Doctor commission calculator](#-doctor-commission-calculator)
 6. [Data model](#-data-model)
-7. [SQL layer](#-sql-layer)
 8. [Key findings](#-key-findings)
 9. [Tech stack](#-tech-stack)
 10. [Repository structure](#-repository-structure)
-11. [How to run the project](#-how-to-run-the-project)
-12. [Data quality notes](#-data-quality-notes)
 13. [Limitations](#-limitations)
 14. [Future improvements](#-future-improvements)
-15. [What I learned](#-what-i-learned)
-16. [About me](#-about-me)
 
 ---
 
@@ -127,7 +120,7 @@ Design choices:
 | Area | Tools |
 
 | BI | Power BI Desktop (bookmarks, what-if parameters, tile slicers, new card visual, gauge) |
-| Language | SQL, DAX |
+| Language | DAX |
 | Images | AI-generated portraits |
 
 ---
